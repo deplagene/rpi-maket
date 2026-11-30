@@ -1,24 +1,21 @@
 :root {
-  /* Brand — winter forest */
-  --color-bg: #f2efe6;
-  --color-surface: #fffdf8;
-  --color-ink: #18271f;
-  --color-ink-nav: #33473a;
-  --color-brand: #1f4a34;
-  --color-brand-hover: #173b29;
-  --color-brand-deep: #173b29;
-  --color-brand-deepest: #10291c;
-  --color-accent: #c25445;
-  --color-accent-deep: #a94338;
-  --color-gold: #c8a45d;
-  --color-gold-soft: #e8d3a4;
-  --color-muted: #5c6a5d;
-  --color-muted-soft: #687567;
-  --color-eyebrow: #3e5b48;
-  --color-on-brand: #fffdf8;
-  --color-hairline: rgba(24, 39, 31, 0.1);
-  --panel-top: #2a5c43;
-  --panel-bottom: #163826;
+  /* Brand — palette from the reference mock */
+  --color-bg: #eef0ff;
+  --color-surface: #ffffff;
+  --color-ink: #1e2146;
+  --color-ink-nav: #3a3d5c;
+  --color-brand: #424b9c;
+  --color-brand-hover: #37408a;
+  --color-brand-deep: #3d4078;
+  --color-accent: #e4a0d5;
+  --color-accent-soft: #f1c5e8;
+  --color-muted: #666a8c;
+  --color-muted-soft: #6f7290;
+  --color-eyebrow: #4b4f84;
+  --color-on-brand: #ffffff;
+  --color-hairline: rgba(30, 33, 70, 0.08);
+  --panel-top: #424b9c;
+  --panel-bottom: #424b9c;
 
   /* Typography */
   --font-sans: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -30,9 +27,9 @@
   --radius-hero: 63px;
 
   /* Elevation */
-  --shadow-bar: 0 10px 24px rgba(24, 39, 31, 0.07), 0 2px 6px rgba(24, 39, 31, 0.05);
-  --shadow-card: 0 12px 28px rgba(24, 39, 31, 0.07), 0 2px 6px rgba(24, 39, 31, 0.04);
-  --shadow-button: 0 10px 20px rgba(24, 39, 31, 0.18), 0 2px 4px rgba(24, 39, 31, 0.12);
+  --shadow-bar: 0 10px 24px rgba(30, 33, 70, 0.07), 0 2px 6px rgba(30, 33, 70, 0.05);
+  --shadow-card: 0 12px 28px rgba(30, 33, 70, 0.06), 0 2px 6px rgba(30, 33, 70, 0.04);
+  --shadow-button: 0 10px 20px rgba(30, 33, 70, 0.18), 0 2px 4px rgba(30, 33, 70, 0.12);
 
   /* Layout */
   --container-width: 1284px;

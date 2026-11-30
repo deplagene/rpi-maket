@@ -65,7 +65,7 @@ export function CatalogPage() {
 
         <ArtCard label="Сезон 2026" className={styles.showcase}>
           <span className={styles.halo} />
-          <TreeArt variant="gold" className={styles.showcaseTree} />
+          <TreeArt variant="blush" className={styles.showcaseTree} />
           <span className={`${styles.snow} ${styles.snowOne}`} />
           <span className={`${styles.snow} ${styles.snowTwo}`} />
           <span className={`${styles.snow} ${styles.snowThree}`} />

@@ -13,9 +13,8 @@
   aspect-ratio: 455 / 304;
   overflow: hidden;
   border-radius: 32px;
-  background:
-    radial-gradient(120% 100% at 22% 0%, var(--panel-top) 0%, var(--color-brand) 54%, var(--panel-bottom) 100%);
-  box-shadow: 0 20px 36px rgba(24, 39, 31, 0.22);
+  background: var(--color-brand);
+  box-shadow: 0 20px 36px rgba(30, 33, 70, 0.22);
 }
 
 .pill {
@@ -24,10 +23,10 @@
   left: 28px;
   z-index: 3;
   padding: 8px 12px;
-  border: 1px solid rgba(255, 253, 248, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.24);
   border-radius: 999px;
-  background: rgba(255, 253, 248, 0.12);
-  color: rgba(255, 253, 248, 0.92);
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.92);
   font-size: 11px;
   font-weight: 700;
   line-height: 1;

@@ -56,7 +56,7 @@
   height: 7px;
   flex: none;
   border-radius: 50%;
-  background: var(--color-gold);
+  background: var(--color-accent);
 }
 
 .backLink {

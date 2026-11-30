@@ -7,7 +7,7 @@ export type TreeVariant =
   | 'wide'
   | 'pine'
   | 'potted'
-  | 'gold'
+  | 'blush'
 
 interface TreeArtProps {
   variant: TreeVariant

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:34:05.018Z",
+  "generatedAt": "2026-12-04T12:41:54.587Z",
   "environment": {
     "viewportDesktop": "1440x806",
     "viewportMobile": "390x844",
@@ -133,17 +133,17 @@
       "fcp": 168,
       "lcp": 168,
       "cls": 0,
-      "ttfb": 5.2,
-      "domContentLoaded": 109.2,
-      "load": 109.2
+      "ttfb": 7,
+      "domContentLoaded": 114.9,
+      "load": 115.1
     },
     "mobile": {
-      "fcp": 144,
-      "lcp": 144,
+      "fcp": 152,
+      "lcp": 152,
       "cls": 0,
-      "ttfb": 5.5,
-      "domContentLoaded": 103.6,
-      "load": 103.7
+      "ttfb": 5.7,
+      "domContentLoaded": 109.8,
+      "load": 110
     }
   },
   "lighthouse": {
@@ -152,34 +152,34 @@
     "bestPractices": 100,
     "seo": 100,
     "metrics": {
-      "fcp": 203.8831,
-      "lcp": 203.8831,
+      "fcp": 204.9235,
+      "lcp": 204.9235,
       "tbt": 0,
       "cls": 0,
-      "speedIndex": 203.8831
+      "speedIndex": 204.9235
     },
     "report": "docs/lighthouse-desktop.json"
   },
   "bundle": {
     "js": {
-      "raw": 281087,
+      "raw": 281090,
       "gzip": 88445,
       "files": [
         {
-          "name": "index-bPe-Uz7Z.js",
-          "bytes": 281087,
+          "name": "index-Dg4IsjZq.js",
+          "bytes": 281090,
           "gzip": 88445
         }
       ]
     },
     "css": {
-      "raw": 25503,
-      "gzip": 5942,
+      "raw": 25145,
+      "gzip": 5809,
       "files": [
         {
-          "name": "index-3AO1RRdv.css",
-          "bytes": 25503,
-          "gzip": 5942
+          "name": "index-CblS43Iw.css",
+          "bytes": 25145,
+          "gzip": 5809
         }
       ]
     },
@@ -187,8 +187,8 @@
       "raw": 38884
     },
     "total": {
-      "raw": 345474,
-      "gzip": 94387
+      "raw": 345119,
+      "gzip": 94254
     }
   },
   "coverage": {

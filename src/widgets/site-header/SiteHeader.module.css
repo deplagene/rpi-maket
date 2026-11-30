@@ -36,7 +36,7 @@
 }
 
 .brandStar {
-  fill: var(--color-gold);
+  fill: var(--color-accent);
 }
 
 .brandText {
@@ -180,12 +180,12 @@
 }
 
 .mobileLink:hover {
-  background: #eef1e7;
+  background: #f4f5ff;
   color: var(--color-ink);
 }
 
 .mobileLinkActive {
-  background: rgba(31, 74, 52, 0.08);
+  background: #f0f1ff;
   color: var(--color-brand-deep);
   font-weight: 600;
 }

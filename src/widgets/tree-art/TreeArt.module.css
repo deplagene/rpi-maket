@@ -6,64 +6,64 @@
 }
 
 .spruce {
-  --tree-top: #2d6246;
-  --tree-mid: #23513a;
-  --tree-bottom: #1a402c;
-  --trunk: #6d4b33;
-  --star: #c8a45d;
-  --ornament: #c25445;
-  --snow: #fffdf8;
+  --tree-top: #5b64b7;
+  --tree-mid: #4a53a2;
+  --tree-bottom: #3b438d;
+  --trunk: #33336b;
+  --star: #e4a0d5;
+  --ornament: #ffffff;
+  --snow: #ffffff;
 }
 
 .silver {
-  --tree-top: #4f746c;
-  --tree-mid: #43665f;
-  --tree-bottom: #375852;
-  --trunk: #6d4b33;
-  --star: #c8a45d;
+  --tree-top: #9a9cd8;
+  --tree-mid: #888bcb;
+  --tree-bottom: #7679bd;
+  --trunk: #33336b;
+  --star: #e4a0d5;
   --ornament: transparent;
-  --snow: #fffdf8;
+  --snow: #ffffff;
 }
 
 .wide {
-  --tree-top: #336243;
-  --tree-mid: #28523a;
-  --tree-bottom: #1e422d;
-  --trunk: #6d4b33;
-  --star: #c8a45d;
-  --ornament: #c25445;
-  --snow: #fffdf8;
+  --tree-top: #4a53a4;
+  --tree-mid: #3c448f;
+  --tree-bottom: #303876;
+  --trunk: #33336b;
+  --star: #e4a0d5;
+  --ornament: #ffffff;
+  --snow: #ffffff;
 }
 
 .pine {
-  --tree-top: #667c4f;
-  --tree-mid: #587044;
-  --tree-bottom: #496139;
-  --trunk: #7a5236;
-  --star: #c8a45d;
+  --tree-top: #a7a8e0;
+  --tree-mid: #9596d3;
+  --tree-bottom: #8384c5;
+  --trunk: #3b3b76;
+  --star: #e4a0d5;
   --ornament: transparent;
-  --snow: #fffdf8;
+  --snow: #ffffff;
 }
 
 .potted {
-  --tree-top: #2f6044;
-  --tree-mid: #245039;
-  --tree-bottom: #1b402c;
-  --trunk: #6d4b33;
-  --star: #c8a45d;
-  --ornament: #e0b96e;
-  --snow: #fffdf8;
-  --pot: #b55b43;
+  --tree-top: #5b64b7;
+  --tree-mid: #4a53a2;
+  --tree-bottom: #3b438d;
+  --trunk: #33336b;
+  --star: #e4a0d5;
+  --ornament: #ffffff;
+  --snow: #ffffff;
+  --pot: #e4a0d5;
 }
 
-.gold {
-  --tree-top: #e6cb93;
-  --tree-mid: #d4b071;
-  --tree-bottom: #c09853;
-  --trunk: #7a4e33;
-  --star: #fff7e5;
-  --ornament: #c25445;
-  --snow: #fffdf8;
+.blush {
+  --tree-top: #f6d2ee;
+  --tree-mid: #efbde4;
+  --tree-bottom: #e4a0d5;
+  --trunk: #3d3a72;
+  --star: #ffffff;
+  --ornament: #ffffff;
+  --snow: #ffffff;
 }
 
 .trunk {
@@ -87,7 +87,7 @@
 }
 
 .shadow {
-  fill: rgba(24, 39, 31, 0.13);
+  fill: rgba(30, 33, 70, 0.13);
 }
 
 .ornaments {
@@ -101,7 +101,7 @@
 .spruce .ornaments,
 .wide .ornaments,
 .potted .ornaments,
-.gold .ornaments {
+.blush .ornaments {
   display: block;
 }
 
@@ -116,8 +116,8 @@
 }
 
 .potHighlight {
-  opacity: 0.16;
-  fill: #fff7e5;
+  opacity: 0.22;
+  fill: #ffffff;
 }
 
 .silver .canopy {
