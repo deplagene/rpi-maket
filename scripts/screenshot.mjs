@@ -3,7 +3,6 @@ import { mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright-core'
-import sharp from 'sharp'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const port = Number(process.env.PREVIEW_PORT ?? 4987)
@@ -50,7 +49,7 @@ async function readLayout(page) {
       hero: box('[data-metrics="hero"]'),
       heroCard: box('[data-metrics="hero-card"]'),
       panel: box('[data-metrics="hero-panel"]'),
-      pink: box('[data-metrics="circle-pink"]'),
+      accent: box('[data-metrics="circle-accent"]'),
       white: box('[data-metrics="circle-white"]'),
       principles: box('[data-metrics="principles"]'),
       footer: box('[data-metrics="footer"]'),
@@ -105,10 +104,20 @@ try {
   const layout = await readLayout(page)
   console.log(JSON.stringify({ layout }, null, 2))
 
-  await page.goto(`${base}/courses`, { waitUntil: 'networkidle' })
+  await page.goto(`${base}/trees`, { waitUntil: 'networkidle' })
   await page.evaluate(() => document.fonts.ready)
   await page.screenshot({
-    path: path.join(root, 'docs', 'screenshots', 'courses-1440x806.png'),
+    path: path.join(root, 'docs', 'screenshots', 'catalog-1440x806.png'),
+  })
+  await page.screenshot({
+    path: path.join(root, 'docs', 'screenshots', 'catalog-full.png'),
+    fullPage: true,
+  })
+
+  await page.goto(`${base}/delivery`, { waitUntil: 'networkidle' })
+  await page.evaluate(() => document.fonts.ready)
+  await page.screenshot({
+    path: path.join(root, 'docs', 'screenshots', 'delivery-1440x806.png'),
   })
 
   const mobile = await browser.newContext({
@@ -127,41 +136,13 @@ try {
   await mobilePage.screenshot({
     path: path.join(root, 'docs', 'screenshots', 'home-390-menu.png'),
   })
-
-  const width = 1440
-  const height = 806
-  const gap = 44
-  const reference = await sharp(path.join(root, 'docs', 'reference.webp'))
-    .resize(width, height, { fit: 'fill', kernel: 'lanczos3' })
-    .png()
-    .toBuffer()
-  const implementation = await sharp(
-    path.join(root, 'docs', 'screenshots', 'home-1440x806.png'),
-  )
-    .png()
-    .toBuffer()
-  const caption = (text, color) =>
-    Buffer.from(
-      `<svg width="${width}" height="${gap}"><rect width="100%" height="100%" fill="#ffffff"/><text x="24" y="29" font-family="Manrope, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="${color}">${text}</text></svg>`,
-    )
-  await sharp({
-    create: {
-      width,
-      height: height * 2 + gap * 2,
-      channels: 3,
-      background: '#ffffff',
-    },
+  await mobilePage.getByRole('button', { name: 'Закрыть меню' }).click()
+  await mobilePage.goto(`${base}/trees`, { waitUntil: 'networkidle' })
+  await mobilePage.evaluate(() => document.fonts.ready)
+  await mobilePage.screenshot({
+    path: path.join(root, 'docs', 'screenshots', 'catalog-390.png'),
+    fullPage: true,
   })
-    .composite([
-      { input: caption('МАКЕТ · REFERENCE', '#424b9c'), top: 0, left: 0 },
-      { input: reference, top: gap, left: 0 },
-      { input: caption('РЕАЛИЗАЦИЯ · REACT', '#1e2146'), top: height + gap, left: 0 },
-      { input: implementation, top: gap * 2 + height, left: 0 },
-    ])
-    .png()
-    .toFile(
-      path.join(root, 'docs', 'screenshots', 'reference-vs-implementation.png'),
-    )
 
   console.log('Screenshots written to docs/screenshots')
 } finally {
