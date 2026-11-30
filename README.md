@@ -111,7 +111,7 @@ src/
 │   └── principles/         # Ряд карточек 01–03
 ├── shared/
 │   ├── config/site.ts      # Единый источник навигации и текстов разделов
-│   ├── ui/art-card/        # Белая карточка + зелёная панель для иллюстраций
+│   ├── ui/art-card/        # Белая карточка + индиговая панель для иллюстраций
 │   ├── ui/button/          # Button и ButtonLink
 │   └── lib/                # useDocumentTitle, cx
 ├── styles/                 # fonts, tokens, reset/global
