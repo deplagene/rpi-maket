@@ -26,7 +26,12 @@ export function AppLayout() {
       </main>
       <footer className={styles.footer} data-metrics="footer">
         <div className={`container ${styles.footerInner}`}>
-          <span className={styles.variant}>Вариант 13 / 30</span>
+          <a className={styles.footerPhone} href="tel:+74951202612">
+            +7 (495) 120-26-12
+          </a>
+          <span className={styles.variant}>
+            © 2026 Хвойтай · живые ёлки из питомника
+          </span>
         </div>
       </footer>
     </div>

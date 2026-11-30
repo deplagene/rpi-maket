@@ -16,11 +16,10 @@
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   color: var(--color-brand-deep);
-  font-size: 22px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.03em;
   white-space: nowrap;
   transition: color 0.16s var(--ease-out);
 }
@@ -29,10 +28,28 @@
   color: var(--color-ink);
 }
 
+.brandMark {
+  width: 24px;
+  height: 28px;
+  flex: none;
+  fill: currentColor;
+}
+
+.brandStar {
+  fill: var(--color-gold);
+}
+
+.brandText {
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.05em;
+}
+
 .nav {
   flex: 1 1 auto;
   min-width: 0;
-  margin-left: 86px;
+  margin-left: 62px;
 }
 
 .navList {
@@ -163,13 +180,13 @@
 }
 
 .mobileLink:hover {
-  background: #f4f5ff;
+  background: #eef1e7;
   color: var(--color-ink);
 }
 
 .mobileLinkActive {
-  background: #f0f1ff;
-  color: var(--color-ink);
+  background: rgba(31, 74, 52, 0.08);
+  color: var(--color-brand-deep);
   font-weight: 600;
 }
 
@@ -207,6 +224,15 @@
   }
 
   .brand {
-    font-size: 20px;
+    gap: 8px;
+  }
+
+  .brandMark {
+    width: 21px;
+    height: 25px;
+  }
+
+  .brandText {
+    font-size: 19px;
   }
 }

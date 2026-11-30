@@ -1,0 +1,54 @@
+.card {
+  width: 100%;
+  aspect-ratio: 567 / 474;
+  border-radius: var(--radius-hero);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.panel {
+  position: relative;
+  width: 80.247%;
+  margin: 8.818% 0 0 9.524%;
+  aspect-ratio: 455 / 304;
+  overflow: hidden;
+  border-radius: 32px;
+  background:
+    radial-gradient(120% 100% at 22% 0%, var(--panel-top) 0%, var(--color-brand) 54%, var(--panel-bottom) 100%);
+  box-shadow: 0 20px 36px rgba(24, 39, 31, 0.22);
+}
+
+.pill {
+  position: absolute;
+  top: 26px;
+  left: 28px;
+  z-index: 3;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 253, 248, 0.24);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.12);
+  color: rgba(255, 253, 248, 0.92);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 760px) {
+  .card {
+    border-radius: 40px;
+  }
+
+  .panel {
+    border-radius: 22px;
+  }
+
+  .pill {
+    top: 16px;
+    left: 16px;
+    padding: 6px 10px;
+    font-size: 10px;
+  }
+}

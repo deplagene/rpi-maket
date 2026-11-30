@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-const SITE_NAME = 'EDU / LAB'
+const SITE_NAME = 'Хвойтай'
 
 export function useDocumentTitle(title: string) {
   useEffect(() => {

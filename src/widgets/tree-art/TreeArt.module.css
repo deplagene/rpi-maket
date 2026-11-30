@@ -1,0 +1,133 @@
+.tree {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.spruce {
+  --tree-top: #2d6246;
+  --tree-mid: #23513a;
+  --tree-bottom: #1a402c;
+  --trunk: #6d4b33;
+  --star: #c8a45d;
+  --ornament: #c25445;
+  --snow: #fffdf8;
+}
+
+.silver {
+  --tree-top: #4f746c;
+  --tree-mid: #43665f;
+  --tree-bottom: #375852;
+  --trunk: #6d4b33;
+  --star: #c8a45d;
+  --ornament: transparent;
+  --snow: #fffdf8;
+}
+
+.wide {
+  --tree-top: #336243;
+  --tree-mid: #28523a;
+  --tree-bottom: #1e422d;
+  --trunk: #6d4b33;
+  --star: #c8a45d;
+  --ornament: #c25445;
+  --snow: #fffdf8;
+}
+
+.pine {
+  --tree-top: #667c4f;
+  --tree-mid: #587044;
+  --tree-bottom: #496139;
+  --trunk: #7a5236;
+  --star: #c8a45d;
+  --ornament: transparent;
+  --snow: #fffdf8;
+}
+
+.potted {
+  --tree-top: #2f6044;
+  --tree-mid: #245039;
+  --tree-bottom: #1b402c;
+  --trunk: #6d4b33;
+  --star: #c8a45d;
+  --ornament: #e0b96e;
+  --snow: #fffdf8;
+  --pot: #b55b43;
+}
+
+.gold {
+  --tree-top: #e6cb93;
+  --tree-mid: #d4b071;
+  --tree-bottom: #c09853;
+  --trunk: #7a4e33;
+  --star: #fff7e5;
+  --ornament: #c25445;
+  --snow: #fffdf8;
+}
+
+.trunk {
+  fill: var(--trunk);
+}
+
+.layerTop {
+  fill: var(--tree-top);
+}
+
+.layerMid {
+  fill: var(--tree-mid);
+}
+
+.layerBottom {
+  fill: var(--tree-bottom);
+}
+
+.star {
+  fill: var(--star);
+}
+
+.shadow {
+  fill: rgba(24, 39, 31, 0.13);
+}
+
+.ornaments {
+  display: none;
+}
+
+.ornaments circle {
+  fill: var(--ornament);
+}
+
+.spruce .ornaments,
+.wide .ornaments,
+.potted .ornaments,
+.gold .ornaments {
+  display: block;
+}
+
+.snow circle {
+  fill: var(--snow);
+  opacity: 0.8;
+}
+
+.pot rect,
+.pot > path:not(.potHighlight) {
+  fill: var(--pot);
+}
+
+.potHighlight {
+  opacity: 0.16;
+  fill: #fff7e5;
+}
+
+.silver .canopy {
+  transform: scaleX(0.9);
+  transform-origin: 50% 100%;
+  transform-box: fill-box;
+}
+
+.pine .canopy {
+  transform: scaleX(0.78);
+  transform-origin: 50% 100%;
+  transform-box: fill-box;
+}

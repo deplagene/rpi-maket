@@ -1,23 +1,24 @@
-import { cx } from '../../shared/lib/cx'
+import { ArtCard } from '../../shared/ui/art-card/ArtCard'
 import styles from './Hero.module.css'
 
 interface HeroArtProps {
-  soon?: boolean
+  label?: string
   className?: string
 }
 
-export function HeroArt({ soon = false, className }: HeroArtProps) {
+export function HeroArt({ label, className }: HeroArtProps) {
   return (
-    <div
-      className={cx(styles.artCard, className)}
-      data-metrics="hero-card"
-      aria-hidden="true"
-    >
-      <div className={styles.panel} data-metrics="hero-panel">
-        {soon && <span className={styles.soon}>скоро</span>}
-        <span className={styles.circlePink} data-metrics="circle-pink" />
-        <span className={styles.circleWhite} data-metrics="circle-white" />
-      </div>
-    </div>
+    <ArtCard label={label} className={className}>
+      <svg className={styles.spark} viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 0c1.5 7 5 10.5 12 12-7 1.5-10.5 5-12 12-1.5-7-5-10.5-12-12 7-1.5 10.5-5 12-12Z" />
+      </svg>
+      <span className={styles.ornamentString} />
+      <span className={styles.ornamentCap} />
+      <span className={styles.circleAccent} data-metrics="circle-accent" />
+      <span className={styles.circleWhite} data-metrics="circle-white" />
+      <span className={`${styles.snow} ${styles.snowOne}`} />
+      <span className={`${styles.snow} ${styles.snowTwo}`} />
+      <span className={`${styles.snow} ${styles.snowThree}`} />
+    </ArtCard>
   )
 }

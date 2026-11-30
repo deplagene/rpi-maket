@@ -21,26 +21,34 @@ export function SectionPage({ section }: SectionPageProps) {
           </h1>
           <p className={styles.lead}>{section.description}</p>
           <div className={styles.statusRow}>
-            <span className={styles.status}>
+            <span className={styles.note}>
               <span className={styles.dot} aria-hidden="true" />
-              Раздел в разработке
+              {section.note}
             </span>
             <Link to="/" className={styles.backLink}>
               ← На главную
             </Link>
           </div>
         </div>
-        <HeroArt soon className={styles.art} />
+        <HeroArt label="Сезон 2026" className={styles.art} />
       </section>
 
       <section
         className={styles.items}
-        aria-label={`${section.title}: материалы раздела`}
+        aria-label={`${section.title}: подробности`}
       >
         {section.items.map((item) => (
-          <article key={item.kicker} className={styles.item}>
+          <article key={item.title} className={styles.item}>
             <p className={styles.kicker}>{item.kicker}</p>
-            <h2 className={styles.itemTitle}>{item.title}</h2>
+            <h2 className={styles.itemTitle}>
+              {item.href ? (
+                <a className={styles.itemLink} href={item.href}>
+                  {item.title}
+                </a>
+              ) : (
+                item.title
+              )}
+            </h2>
             <p className={styles.itemText}>{item.description}</p>
           </article>
         ))}

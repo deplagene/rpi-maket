@@ -47,35 +47,41 @@
   justify-self: start;
 }
 
-/* ---- Decorative composition ------------------------------------------- */
+/* ---- Decorations inside the art panel ---------------------------------- */
 
-.artCard {
-  aspect-ratio: 567 / 474;
-  border-radius: var(--radius-hero);
-  background: var(--color-surface);
-  box-shadow: var(--shadow-card);
+.ornamentString {
+  position: absolute;
+  top: 0;
+  left: 57.7%;
+  width: 1px;
+  height: 16.1%;
+  background: linear-gradient(
+    to bottom,
+    rgba(200, 164, 93, 0.05) 0%,
+    rgba(200, 164, 93, 0.55) 100%
+  );
 }
 
-.panel {
-  position: relative;
-  width: 80.247%;
-  margin: 8.818% 0 0 9.524%;
-  aspect-ratio: 455 / 304;
-  overflow: hidden;
-  border-radius: 32px;
-  background: var(--color-brand);
-  box-shadow: 0 20px 36px rgba(30, 33, 70, 0.2);
+.ornamentCap {
+  position: absolute;
+  top: calc(16.1% - 7px);
+  left: calc(57.7% - 8px);
+  width: 16px;
+  height: 7px;
+  border-radius: 3px 3px 1px 1px;
+  background: linear-gradient(to bottom, var(--color-gold-soft), var(--color-gold));
+  box-shadow: 0 2px 4px rgba(8, 22, 14, 0.35);
 }
 
-.circlePink {
+.circleAccent {
   position: absolute;
   top: 16.1%;
   left: 35.7%;
   width: 44.05%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: var(--color-accent);
-  box-shadow: 0 14px 26px rgba(30, 33, 70, 0.22);
+  background: radial-gradient(circle at 36% 28%, #d47966 0%, var(--color-accent) 48%, var(--color-accent-deep) 100%);
+  box-shadow: 0 14px 26px rgba(16, 41, 28, 0.32);
 }
 
 .circleWhite {
@@ -85,26 +91,53 @@
   width: 19.84%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 10px 22px rgba(30, 33, 70, 0.22);
+  background: var(--color-on-brand);
+  box-shadow: 0 10px 22px rgba(16, 41, 28, 0.28);
 }
 
-.soon {
+.spark {
   position: absolute;
   top: 26px;
-  left: 28px;
-  z-index: 1;
-  padding: 8px 12px;
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.1);
-  color: rgba(255, 255, 255, 0.86);
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  backdrop-filter: blur(6px);
+  right: 28px;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  color: var(--color-gold);
+  opacity: 0.9;
+}
+
+.spark path {
+  fill: currentColor;
+}
+
+.snow {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--color-on-brand);
+  opacity: 0.55;
+}
+
+.snowOne {
+  top: 17%;
+  left: 11%;
+  width: 5px;
+  height: 5px;
+}
+
+.snowTwo {
+  top: 72%;
+  left: 7%;
+  width: 3px;
+  height: 3px;
+  opacity: 0.4;
+}
+
+.snowThree {
+  top: 79%;
+  left: 58%;
+  width: 3px;
+  height: 3px;
+  opacity: 0.35;
 }
 
 @media (max-width: 1180px) {
@@ -129,7 +162,7 @@
 @media (max-width: 760px) {
   .title {
     margin-top: 20px;
-    font-size: clamp(32px, 9.2vw, 40px);
+    font-size: clamp(27px, 8.2vw, 36px);
     line-height: 1.2;
   }
 
@@ -153,18 +186,10 @@
     margin-top: 38px;
   }
 
-  .artCard {
-    border-radius: 40px;
-  }
-
-  .panel {
-    border-radius: 22px;
-  }
-
-  .soon {
+  .spark {
     top: 16px;
-    left: 16px;
-    padding: 6px 10px;
-    font-size: 10px;
+    right: 16px;
+    width: 18px;
+    height: 18px;
   }
 }

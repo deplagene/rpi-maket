@@ -8,6 +8,26 @@ import styles from './SiteHeader.module.css'
 const navLinkClass = ({ isActive }: { isActive: boolean }) =>
   cx(styles.navLink, isActive && styles.navLinkActive)
 
+function BrandMark() {
+  return (
+    <svg
+      className={styles.brandMark}
+      viewBox="0 0 28 32"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        className={styles.brandStar}
+        d="M14 0c.7 2.9 2.1 4.3 5 5-2.9.7-4.3 2.1-5 5-.7-2.9-2.1-4.3-5-5 2.9-.7 4.3-2.1 5-5Z"
+      />
+      <path d="M14 6 20 15H8Z" />
+      <path d="M14 11 23 22H5Z" />
+      <path d="M14 17 26 29H2Z" />
+      <rect x="11" y="28" width="6" height="4" rx="1.5" />
+    </svg>
+  )
+}
+
 export function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
@@ -32,10 +52,11 @@ export function SiteHeader() {
         <Link
           to={HOME.path}
           className={styles.brand}
-          aria-label="EDU / LAB — на главную"
+          aria-label="Хвойтай — на главную"
           onClick={closeMenu}
         >
-          EDU / LAB
+          <BrandMark />
+          <span className={styles.brandText}>ХВОЙТАЙ</span>
         </Link>
 
         <nav className={styles.nav} aria-label="Основная навигация" data-metrics="nav">
