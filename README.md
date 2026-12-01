@@ -21,7 +21,7 @@
 Нужен Node.js **>= 20.19** (рекомендуется 22 LTS; проект проверен на Node 26).
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/deplagene/rpi-maket.git
 cd rpi-maket
 npm ci
 npm run dev
