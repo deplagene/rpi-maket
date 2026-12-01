@@ -1,0 +1,50 @@
+.principles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 41px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  min-height: 78px;
+  padding: 0 20px;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.index {
+  flex: 0 0 65px;
+  color: var(--color-muted-soft);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.08em;
+}
+
+.label {
+  color: var(--color-ink);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (max-width: 900px) {
+  .principles {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .card {
+    min-height: 72px;
+  }
+}
+
+@media (max-width: 760px) {
+  .index {
+    flex-basis: 52px;
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+.vite
+*.local
+.DS_Store
+lighthouse-report.html
+docs/lighthouse-desktop.json
+metrics-output
